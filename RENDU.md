@@ -108,7 +108,7 @@
 ## Exercice 6 — Portainer & Mario
 
 12. URL publique de votre Mario :
-    > https://jubilant-palm-tree-5wrrrg5qg6wcv647-8585.app.github.dev/
+    > https://effective-enigma-vxrrr6wvpw6cprw5-8585.app.github.dev/
 
 13. Retrouvez le Deployment `mario` en ligne de commande. Portainer et `kubectl` parlent-ils au même composant ? Lequel ?
     > La commande kubectl get deploy mario -o yaml permet
